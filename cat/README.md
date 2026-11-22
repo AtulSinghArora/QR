@@ -25,6 +25,10 @@ Overall, these results point towards a theory of thermodynamics where computatio
 | [1.1](BoundedThermo_1v1.pdf) | v1.1 | Added thermalised catalysts; rehauled the tech overview; [corrections](list-of-typos-stoc-submission.pdf) | 
 | [1.0](BoundedThermo_1v0.pdf) | v1 | arXiv version |
 
+### Presentation
+
+[![Watch the video](https://img.youtube.com/vi/ol8lhs_AQ5o/0.jpg)](https://www.youtube.com/watch?v=ol8lhs_AQ5o)
+
 
 ### Authors
 
