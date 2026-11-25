@@ -20,9 +20,9 @@ Overall, these results point towards a theory of thermodynamics where computatio
 <sub> [ [current](BoundedThermo_1v0.pdf) | [arXiv](http://arxiv.org/abs/2609.40323) ] </sub>
 
 
-| Version | arXiv | Changes | 
+| Version | arXiv | Remarks | 
 | -- | -- | -- |
-| [1.1](BoundedThermo_1v1.pdf) | v1.1 | Added thermalised catalysts; rehauled the tech overview; [corrections](list-of-typos-stoc-submission.pdf) | 
+| [1.1](BoundedThermo_1v1.pdf) | - | Added thermalised catalysts; rehauled the tech overview; [corrections](list-of-typos-stoc-submission.pdf) | 
 | [1.0](BoundedThermo_1v0.pdf) | v1 | arXiv version |
 
 ### Presentation
